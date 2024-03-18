@@ -1,5 +1,7 @@
 Welcome to the CoFFee wiki!
 
+Here are some tutorials and help page to use _CoFFee_. These may lag behind the development of the toolbox itself, so check the version validity at the bottom of the page and let us know if anything does not work or is inaccurate.
+
 # 1. Conversion
 
 ## Tutorials
