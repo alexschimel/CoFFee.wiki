@@ -4,6 +4,8 @@ Welcome to the CoFFee wiki!
 
 ## Tutorials
 
+For simple tutorials on converting raw data files to access seafloor data (bathymetry and backscatter) or water-column data, see:
+
 [1.1 Convert a file to access bathymetry and backscatter](https://github.com/alexschimel/CoFFee/wiki/1.1-Convert-a-file-to-access-bathymetry-and-backscatter)
 
 [1.2. Convert a file to access water‐column data](https://github.com/alexschimel/CoFFee/wiki/1.2.-Convert-a-file-to-access-water%E2%80%90column-data)
