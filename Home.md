@@ -18,6 +18,22 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 [1.5. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.5.-Low%E2%80%90level-conversion-functions)
 
-# 2. Water-column data manipulation
+# 2. Seafloor data data manipulation
 
 to do...
+* grid bathymetry/backscatter
+* angular response?
+
+# 3. Water-column data manipulation
+
+to do...
+* ping display (wedge, projected)
+* specular filter
+* stacking (range, depth, fan)
+* vertical echo-integration 
+
+# 4. Other?
+
+to do...
+* extract and plot navigation
+* extract and list parameters (Kopp)
