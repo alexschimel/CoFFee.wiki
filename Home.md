@@ -1,4 +1,4 @@
-Welcome to the CoFFee wiki! Here are some tutorials and help page to use _CoFFee_. 
+Welcome to the _CoFFee_ wiki! Here are some tutorials and help page to use _CoFFee_. 
 
 **Important note**: _CoFFee_ is under active development so this wiki may lag behind the development of the toolbox itself. See the date and version validity at the bottom of each page, and contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
 
