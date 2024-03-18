@@ -20,7 +20,7 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 [1.5. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.5.-Low%E2%80%90level-conversion-functions)
 
-# 2. Seafloor data data manipulation
+# 2. Seafloor data manipulation
 
 to do...
 * grid bathymetry/backscatter
