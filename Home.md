@@ -12,6 +12,9 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 [1.2. Convert a file to access water‐column data](https://github.com/alexschimel/CoFFee/wiki/1.2.-Convert-a-file-to-access-water%E2%80%90column-data)
 
+to do...
+* batch converting
+
 ## Help
 
 [1.3 Converted data format](https://github.com/alexschimel/CoFFee/wiki/1.3-Converted-data-format)
@@ -20,10 +23,11 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 [1.5. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.5.-Low%E2%80%90level-conversion-functions)
 
-# 2. Seafloor data manipulation
+# 2. Seafloor data processing
 
 to do...
-* grid bathymetry/backscatter
+* basic processing (navigation, georeferencing, bottom filtering)
+* bathymetry/backscatter gridding
 * angular response?
 
 # 3. Water-column data manipulation
