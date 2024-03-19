@@ -16,7 +16,7 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 ## Help
 
-[1.4 Converted data format](https://github.com/alexschimel/CoFFee/wiki/1.4-Converted-data-format)
+[1.4. Converted data format](https://github.com/alexschimel/CoFFee/wiki/1.4.-Converted-data-format)
 
 [1.5. CFF_convert_raw_files](https://github.com/alexschimel/CoFFee/wiki/1.5.-CFF_convert_raw_files)
 
