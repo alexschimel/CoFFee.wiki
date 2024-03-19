@@ -23,14 +23,20 @@ to do...
 
 [1.5. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.5.-Low%E2%80%90level-conversion-functions)
 
-# 2. Seafloor data processing
+# 2. Navigation data processing
+
+to do...
+* extract and plot navigation
+
+# 3. Seafloor data processing
 
 to do...
 * basic processing (navigation, georeferencing, bottom filtering)
 * bathymetry/backscatter gridding
 * angular response?
+* DEM differentiating?
 
-# 3. Water-column data manipulation
+# 4. Water-column data manipulation
 
 to do...
 * ping display (wedge, projected)
@@ -40,6 +46,5 @@ to do...
 
 # 4. Other?
 
-to do...
-* extract and plot navigation
+to do
 * extract and list parameters (Kopp)
