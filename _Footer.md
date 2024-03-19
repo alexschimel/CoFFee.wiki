@@ -1,1 +1,1 @@
-Valid as of 18 March 2024 (CoFFee [v2.0.0-alpha.15](https://github.com/alexschimel/CoFFee/releases/tag/v2.0.0-alpha.15)). Contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
+Valid as of 19 March 2024 (CoFFee [v2.0.0-alpha.16](https://github.com/alexschimel/CoFFee/releases/tag/v2.0.0-alpha.16)). Contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
