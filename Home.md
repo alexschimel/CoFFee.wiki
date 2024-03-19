@@ -12,7 +12,7 @@ For simple tutorials on converting raw data files to access seafloor data (bathy
 
 [1.2. Convert a file to access water‐column data](https://github.com/alexschimel/CoFFee/wiki/1.2.-Convert-a-file-to-access-water%E2%80%90column-data)
 
-[1.3. Batch conversion](https://github.com/alexschimel/CoFFee/wiki/1.3.-Batch-conversion) (to do)
+[1.3. Batch conversion](https://github.com/alexschimel/CoFFee/wiki/1.3.-Batch-conversion)
 
 ## Help
 
