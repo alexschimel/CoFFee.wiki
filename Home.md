@@ -35,15 +35,25 @@ To do...
 * about CFF_compute_ping_navigation_v2
 * about CFF_georeference_bottom_detect
 
-# 4. Water-column data manipulation
+# 3. Water-column data manipulation
+
+## Tutorials
 
 to do...
-* ping display (wedge, projected)
-* specular filter
-* stacking (range, depth, fan)
-* vertical echo-integration 
+* Single-ping WCD display (wedge, projected)
+* WCD specular filter
+* WCD stacking (range, depth, fan)
+* WCD vertical echo-integration
+ 
+## Help
+
+to do...
 
 # 4. Other?
 
+## Tutorials
+
 to do
 * extract and list parameters (Kopp)
+
+## Help
