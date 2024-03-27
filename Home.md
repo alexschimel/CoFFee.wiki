@@ -20,17 +20,20 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 
 [1.6. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.6.-Low%E2%80%90level-conversion-functions)
 
-# 2. Navigation data processing
+# 2. Seafloor data processing
 
-2.1. Extract and plot navigation (to do)
+## Tutorials
+[2.1 Georeferenced seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1-Georeferenced-seafloor-data)
 
-# 3. Seafloor data processing
-
-to do...
-* basic processing (navigation, georeferencing, bottom filtering)
+To do...
+* bottom filtering
 * bathymetry/backscatter gridding
 * angular response?
 * DEM differentiating?
+
+## Help
+* about CFF_compute_ping_navigation_v2
+* about CFF_georeference_bottom_detect
 
 # 4. Water-column data manipulation
 
