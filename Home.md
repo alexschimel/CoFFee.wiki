@@ -23,7 +23,7 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 # 2. Seafloor data processing
 
 ## Tutorials
-[2.1 Georeferenced seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1-Georeferenced-seafloor-data)
+[2.1 Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1-Georeference-seafloor-data)
 
 To do...
 * bottom filtering
