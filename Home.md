@@ -1,6 +1,9 @@
 Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoFFee_. 
 
-**Important note**: _CoFFee_ is under active development so this wiki may lag behind the development of the toolbox itself. See the date and version validity at the bottom of each page, and contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
+Before you read these, some **important notes**: 
+* These pages assume that you have successfully installed _CoFFee_ on your machine. For help on downloading and installing _CoFFee_, see the code's [README file](https://github.com/alexschimel/CoFFee/blob/master/README.md). 
+* The processing of acoustic data in _CoFFee_ is often highly simplified. For example, (to date) it does not account for vessel motion (roll, pitch, heave), it does not re-raybend the soundings, and it does not radiometrically correct the backscatter data. It is also not optimised for speed. In other words, it does not process data to the level of quality and speed of a professional hydrographic software. If you need professional results, you will need professional software. As detailed in the code's [LICENSE file](https://github.com/alexschimel/CoFFee/blob/master/LICENSE), the authors are not liable for any issues arising from using this software. 
+* _CoFFee_ is under active development so this wiki may lag behind the development of the toolbox itself. See the date and version validity at the bottom of each page, and contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
 
 # 1. Converting raw data
 
