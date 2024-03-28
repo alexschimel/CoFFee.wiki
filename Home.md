@@ -20,12 +20,14 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 
 [1.6. Low‐level conversion functions](https://github.com/alexschimel/CoFFee/wiki/1.6.-Low%E2%80%90level-conversion-functions)
 
-# 2. Seafloor data processing
+# 2. Georeferencing
 
 ## Tutorials
-[2.1 Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1-Georeference-seafloor-data)
+[2.1. Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1.-Georeference-seafloor-data)
+[2.2. Georeference water‐column data](https://github.com/alexschimel/CoFFee/wiki/2.2.-Georeference-water%E2%80%90column-data-(IN-PROGRESS...))
 
 To do...
+
 * bottom filtering
 * bathymetry/backscatter gridding
 * angular response?
@@ -40,7 +42,6 @@ To do...
 ## Tutorials
 
 to do...
-* Single-ping WCD display (wedge, projected)
 * WCD specular filter
 * WCD stacking (range, depth, fan)
 * WCD vertical echo-integration
