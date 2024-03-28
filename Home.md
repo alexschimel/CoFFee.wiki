@@ -25,7 +25,7 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 ## Tutorials
 [2.1. Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1.-Georeference-seafloor-data)
 
-[2.2. Georeference water‐column data](https://github.com/alexschimel/CoFFee/wiki/2.2.-Georeference-water%E2%80%90column-data-(IN-PROGRESS...))
+[2.2. Georeference water‐column data](https://github.com/alexschimel/CoFFee/wiki/2.2.-Georeference-water%E2%80%90column-data)
 
 ## Help
 * about CFF_compute_ping_navigation_v2 (to do)
