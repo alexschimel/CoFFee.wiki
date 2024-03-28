@@ -2,7 +2,7 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 
 **Important note**: _CoFFee_ is under active development so this wiki may lag behind the development of the toolbox itself. See the date and version validity at the bottom of each page, and contact [the authors](https://github.com/alexschimel/CoFFee?tab=readme-ov-file#authors) if anything does not work or is inaccurate.
 
-# 1. Raw data conversion
+# 1. Converting raw data
 
 ## Tutorials
 
@@ -24,37 +24,36 @@ Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoF
 
 ## Tutorials
 [2.1. Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1.-Georeference-seafloor-data)
+
 [2.2. Georeference water‐column data](https://github.com/alexschimel/CoFFee/wiki/2.2.-Georeference-water%E2%80%90column-data-(IN-PROGRESS...))
 
-To do...
-
-* bottom filtering
-* bathymetry/backscatter gridding
-* angular response?
-* DEM differentiating?
-
 ## Help
-* about CFF_compute_ping_navigation_v2
-* about CFF_georeference_bottom_detect
+* about CFF_compute_ping_navigation_v2 (to do)
+* about CFF_georeference_bottom_detect (to do)
 
-# 3. Water-column data manipulation
+# 3. Gridding and mosaicking
 
 ## Tutorials
+* 3.1. Gridding seafloor data (to do)
+* 3.2. Gridding water-column data (to do)
+* 3.3. Mosaicking several grids (to do)
 
-to do...
-* WCD specular filter
-* WCD stacking (range, depth, fan)
-* WCD vertical echo-integration
+# 4. Processing seafloor data
+
+## Tutorials
+* 4.1. Angular response?
+* 4.2. Differencing DEMs?
+
+# 5. Water-column data processing 
+
+## Tutorials
+* 5.1. Bottom filtering (to do)
+* 5.2. WCD specular filter (to do)
+* 5.3. WCD radiometric correction  (to do)
+* 5.4. WCD stacking (range, depth, fan) (to do)
+* 5.5. WCD vertical echo-integration (to do)
  
-## Help
-
-to do...
-
-# 4. Other?
+# 6. Other
 
 ## Tutorials
-
-to do
-* extract and list parameters (Kopp)
-
-## Help
+* 6.1. Extract and list parameters (Kopp)?
