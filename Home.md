@@ -47,7 +47,7 @@ Before you read these, some **important notes**:
 * 4.1. Angular response?
 * 4.2. Differencing DEMs?
 
-# 5. Water-column data processing 
+# 5. Processing water-column data
 
 ## Tutorials
 * 5.1. Bottom filtering (to do)
