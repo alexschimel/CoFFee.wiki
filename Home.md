@@ -26,37 +26,51 @@ Before you read these, some **important notes**:
 # 2. Georeferencing
 
 ## Tutorials
+
 [2.1. Georeference seafloor data](https://github.com/alexschimel/CoFFee/wiki/2.1.-Georeference-seafloor-data)
 
 [2.2. Georeference water‐column data](https://github.com/alexschimel/CoFFee/wiki/2.2.-Georeference-water%E2%80%90column-data)
 
 ## Help
-* about CFF_compute_ping_navigation_v2 (to do)
-* about CFF_georeference_bottom_detect (to do)
+
+2.3. About CFF_compute_ping_navigation_v2 (to do)
+
+2.4. About CFF_georeference_bottom_detect (to do)
 
 # 3. Gridding and mosaicking
 
 ## Tutorials
-* 3.1. Gridding seafloor data (to do)
-* 3.2. Gridding water-column data (to do)
-* 3.3. Mosaicking several grids (to do)
+
+3.1. Grid seafloor data (to do)
+
+3.2. Grid water-column data (to do)
+
+3.3. Mosaic several grids (to do)
 
 # 4. Processing seafloor data
 
 ## Tutorials
-* 4.1. Angular response?
-* 4.2. Differencing DEMs?
+
+4.1. Angular response?
+
+4.2. Difference DEMs?
 
 # 5. Processing water-column data
 
 ## Tutorials
-* 5.1. Bottom filtering (to do)
-* 5.2. WCD specular filter (to do)
-* 5.3. WCD radiometric correction  (to do)
-* 5.4. WCD stacking (range, depth, fan) (to do)
-* 5.5. WCD vertical echo-integration (to do)
+
+5.1. Filter bottom detection (to do)
+
+5.2. Filter the water-column data specular (Slant-Range Signal Normalization filter) (to do)
+
+5.3. Water-column data radiometric correction  (to do)
+
+[5.4. Stack water-column data (in range, depth, fan)](https://github.com/alexschimel/CoFFee/wiki/5.4.-Stack-water%E2%80%90column-data-(in-range,-depth,-fan)) 
+
+5.5. Water-column data vertical echo-integration (to do)
  
 # 6. Other
 
 ## Tutorials
-* 6.1. Extract and list parameters (Kopp)?
+
+6.1. Extract and list parameters (Kopp)? (to do)
