@@ -1,4 +1,6 @@
-Welcome to the _CoFFee_ wiki! Here are some tutorials and help pages to use _CoFFee_. 
+Welcome to the _CoFFee_ wiki! 
+
+Here are some tutorials and help pages to use _CoFFee_. 
 
 Before you read these, some **important notes**: 
 * These pages assume that you have successfully installed _CoFFee_ on your machine. For help on downloading and installing _CoFFee_, see the code's [README file](https://github.com/alexschimel/CoFFee/blob/master/README.md). 
