@@ -67,7 +67,7 @@ Before you read these, some **important notes**:
 
 5.3. Water-column data radiometric correction  (to do)
 
-[5.4. Stack water-column data (in range, depth, fan)](https://github.com/alexschimel/CoFFee/wiki/5.4.-Stack-water%E2%80%90column-data-(in-range,-depth,-fan)) 
+[5.4. Stack water-column data (in range, depth, fan)](https://github.com/alexschimel/CoFFee/wiki/5.4.-Stack-water%E2%80%90column-data-in-range,-depth,-or-fan) 
 
 5.5. Water-column data vertical echo-integration (to do)
  
