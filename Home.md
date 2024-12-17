@@ -39,15 +39,15 @@ Before you read these, some **important notes**:
 
 2.4. About CFF_georeference_bottom_detect (to do)
 
+2.4. Batch processing navigation and batch seafloor georeferencing (to do)
+
 # 3. Gridding and mosaicking
 
 ## Tutorials
 
 3.1. Grid seafloor data (to do)
 
-3.2. Grid water-column data (to do)
-
-3.3. Mosaic several grids (to do)
+3.2. Mosaic several grids (to do)
 
 # 4. Processing seafloor data
 
@@ -63,13 +63,17 @@ Before you read these, some **important notes**:
 
 5.1. Filter bottom detection (to do)
 
-5.2. Filter the water-column data specular (Slant-Range Signal Normalization filter) (to do)
+5.2. Water-column data radiometric correction (to do)
 
-5.3. Water-column data radiometric correction  (to do)
+5.3. Filter the water-column data specular (Slant-Range Signal Normalization filter) (to do)
 
-[5.4. Stack water-column data (in range, depth, fan)](https://github.com/alexschimel/CoFFee/wiki/5.4.-Stack-water%E2%80%90column-data) 
+5.4. Masking water-column data (to do)
 
-5.5. Water-column data vertical echo-integration (to do)
+5.5. Batch processing water-column data (to do)
+
+[5.6. Stack water-column data (in range, depth, fan)](https://github.com/alexschimel/CoFFee/wiki/5.6.-Stack-water%E2%80%90column-data) 
+
+5.7. Water-column data vertical echo-integration (to do)
  
 # 6. Other
 
